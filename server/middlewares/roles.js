@@ -1,6 +1,3 @@
-/**
- * Middleware 3 : Contrôle du rôle minimum requis sur une route.
- */
 function requireRole(...allowedRoles) {
   return (req, res, next) => {
     if (!req.user || !allowedRoles.includes(req.user.role)) {

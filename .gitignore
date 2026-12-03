@@ -1,10 +1,10 @@
 Livrables_TD1/
+Livrables_TD1_Partie2/
+TP_Neo4j/
 **/node_modules/
 **/dist/
 *.zip
 *.log
 .DS_Store
 Thumbs.db
-
-
 .env

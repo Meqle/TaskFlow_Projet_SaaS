@@ -3,9 +3,6 @@ const config = require('../config');
 const User = require('../models/User');
 const { tenantStorage } = require('../models/tenantPlugin');
 
-/**
- * Middleware 1 : Vérifie le JWT stocké dans le cookie httpOnly.
- */
 async function auth(req, res, next) {
   try {
     let token = req.cookies?.token;
@@ -19,7 +16,6 @@ async function auth(req, res, next) {
 
     const payload = jwt.verify(token, config.jwtSecret);
 
-    // Vérification en base hors filtre tenant que le compte existe et est actif
     const user = await tenantStorage.run({ bypassTenant: true }, () =>
       User.findById(payload.userId).lean()
     );

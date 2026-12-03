@@ -2,6 +2,10 @@
 **/dist
 .git
 .gitignore
+Livrables_TD1
+Livrables_TD1_Partie2
+TP_Neo4j
+mongo-init
+tests
 *.zip
 *.pdf
-

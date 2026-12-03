@@ -92,10 +92,7 @@
         <button class="btn btn-sm" @click="handleLogout">Déconnexion</button>
       </div>
     </header>
-
-    <!-- ================================================================= -->
     <!-- VUE SUPER-ADMIN : GESTION DES ENTREPRISES                         -->
-    <!-- ================================================================= -->
     <div v-if="user.role === 'super_admin' && activeTab === 'companies'" class="content-area" style="max-width: 1100px; margin: 0 auto;">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px;">
         <div>
@@ -138,10 +135,7 @@
         </table>
       </div>
     </div>
-
-    <!-- ================================================================= -->
     <!-- VUE PROJETS, KANBAN, LISTE & NOTES (ENTREPRISE)                   -->
-    <!-- ================================================================= -->
     <div v-if="user.role !== 'super_admin' && activeTab === 'kanban'" class="main-layout">
       <aside class="sidebar">
         <div class="sidebar-header">
@@ -377,10 +371,7 @@
         </div>
       </main>
     </div>
-
-    <!-- ================================================================= -->
     <!-- VUE TABLEAU DE BORD D'ENTREPRISE                                  -->
-    <!-- ================================================================= -->
     <div v-if="user.role !== 'super_admin' && activeTab === 'dashboard'" class="content-area" style="max-width: 1100px; margin: 0 auto;">
       <div style="margin-bottom: 18px;">
         <h2 style="font-size: 16px; font-weight: 600;">Tableau de bord — {{ company?.name }}</h2>
@@ -443,10 +434,7 @@
         </table>
       </div>
     </div>
-
-    <!-- ================================================================= -->
     <!-- VUE UTILISATEURS (COMPANY_ADMIN OU SUPER_ADMIN)                   -->
-    <!-- ================================================================= -->
     <div v-if="activeTab === 'users'" class="content-area" style="max-width: 1100px; margin: 0 auto;">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px;">
         <div>
@@ -488,10 +476,7 @@
         </table>
       </div>
     </div>
-
-    <!-- ================================================================= -->
     <!-- VUE PARAMÈTRES DE L'ENTREPRISE (COMPANY_ADMIN)                    -->
-    <!-- ================================================================= -->
     <div v-if="user.role === 'company_admin' && activeTab === 'company_settings'" class="content-area" style="max-width: 640px; margin: 0 auto;">
       <div style="margin-bottom: 18px;">
         <h2 style="font-size: 16px; font-weight: 600;">Paramètres de l'entreprise</h2>
@@ -520,10 +505,7 @@
         </form>
       </div>
     </div>
-
-    <!-- ================================================================= -->
     <!-- MODALE ENTREPRISE (SUPER-ADMIN)                                   -->
-    <!-- ================================================================= -->
     <div v-if="companyModal.open" class="modal-backdrop" @click.self="companyModal.open = false">
       <div class="modal-box">
         <div class="modal-header">
@@ -580,10 +562,7 @@
         </form>
       </div>
     </div>
-
-    <!-- ================================================================= -->
     <!-- MODALE UTILISATEUR                                                -->
-    <!-- ================================================================= -->
     <div v-if="userModal.open" class="modal-backdrop" @click.self="userModal.open = false">
       <div class="modal-box">
         <div class="modal-header">
@@ -636,10 +615,7 @@
         </form>
       </div>
     </div>
-
-    <!-- ================================================================= -->
     <!-- MODALE MON PROFIL                                                 -->
-    <!-- ================================================================= -->
     <div v-if="profileModal.open" class="modal-backdrop" @click.self="profileModal.open = false">
       <div class="modal-box">
         <div class="modal-header">
@@ -669,10 +645,7 @@
         </form>
       </div>
     </div>
-
-    <!-- ================================================================= -->
     <!-- MODALE PROJET & MEMBRES                                           -->
-    <!-- ================================================================= -->
     <div v-if="projectModal.open" class="modal-backdrop" @click.self="projectModal.open = false">
       <div class="modal-box">
         <div class="modal-header">
@@ -722,10 +695,7 @@
         </form>
       </div>
     </div>
-
-    <!-- ================================================================= -->
     <!-- MODALE TÂCHE, CHECKLIST & COMMENTAIRES                            -->
-    <!-- ================================================================= -->
     <div v-if="taskModal.open" class="modal-backdrop" @click.self="taskModal.open = false">
       <div class="modal-box">
         <div class="modal-header">
